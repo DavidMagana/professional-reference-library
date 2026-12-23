@@ -61,3 +61,61 @@ Candidate queries, not measured traffic estimates:
 - Use licensed/approved business contact information, accessible content, truthful listings, and appropriate privacy disclosure. Never upload personal contacts to ad platforms or scrape private profiles. Do not launch a campaign or alter a live site without the appropriate approval.
 
 The operating principle is quality of demand and meaningful business outcomes rather than sheer visitor counts.
+
+
+## Directory distribution: startup and software launches
+
+- [What Launched Today directory submission](https://whatlaunched.today/directory-submission): paid manual submission packages advertised at $80 (30+), $149 (60+), $199 (100+); exact destinations and acceptance vary. Do not buy for ranking credit; check relevance and listing rules. Google treats low-quality directory links and paid ranking-credit links as spam. [Google policy](https://developers.google.com/search/docs/essentials/spam-policies#link-spam).
+- For real estate, prioritize broker profiles, relevant real estate directories, eligible Google Business Profiles, and local editorial or association references over SaaS launch sites.
+- Candidate inventory transcribed from a December 23, 2026 X post; individually unverified, not endorsements or submission targets by default.
+
+- [sourceforge.net](https://sourceforge.net)
+- [saashub.com](https://saashub.com)
+- [fazier.com](https://fazier.com)
+- [twelve.tools](https://twelve.tools)
+- [whatlaunched.today](https://whatlaunched.today)
+- [findly.tools](https://findly.tools)
+- [dang.ai](https://dang.ai)
+- [toolpilot.ai](https://toolpilot.ai)
+- [pitchwall.co](https://pitchwall.co)
+- [uneed.best](https://uneed.best)
+- [peerpush.com](https://peerpush.com)
+- [dev.to](https://dev.to)
+- [tools.launchllama.co](https://tools.launchllama.co)
+- [goodaitools.com](https://goodaitools.com)
+- [tinylaunch.com](https://tinylaunch.com)
+- [smollaunch.com](https://smollaunch.com)
+- [launchigniter.com](https://launchigniter.com)
+- [nicklaunches.com](https://nicklaunches.com)
+- [devhunt.org](https://devhunt.org)
+- [productwatch.com](https://productwatch.com)
+- [scrolllaunch.com](https://scrolllaunch.com)
+- [toolfame.com](https://toolfame.com)
+- [auraplusplus.com](https://auraplusplus.com)
+- [startupbase.io](https://startupbase.io)
+- [microlaunch.net](https://microlaunch.net)
+- [betterlaunch.co](https://betterlaunch.co)
+- [noonlaunch.com](https://noonlaunch.com)
+- [buildrship.xyz](https://buildrship.xyz)
+- [productsboost.com](https://productsboost.com)
+- [futuretools.io](https://futuretools.io)
+- [buildhop.com](https://buildhop.com)
+- [launchpanda.dev](https://launchpanda.dev)
+- [easylaunch.io](https://easylaunch.io)
+- [shipnlaunch.com](https://shipnlaunch.com)
+- [vibecodinglist.com](https://vibecodinglist.com)
+- [turbo0.com](https://turbo0.com)
+- [startuptrusted.com](https://startuptrusted.com)
+- [codehype.ai](https://codehype.ai)
+- [starterbest.com](https://starterbest.com)
+- [startupfame.com](https://startupfame.com)
+- [f6s.com](https://f6s.com)
+- [sameproduct.com](https://sameproduct.com)
+- [stackboo.com](https://stackboo.com)
+- [launchit.fast](https://launchit.fast)
+- [megalaun.ch](https://megalaun.ch)
+- [dailypings.com](https://dailypings.com)
+- [launchaf.com](https://launchaf.com)
+- [divvlaunches.com](https://divvlaunches.com)
+- [launchpadly.com](https://launchpadly.com)
+- [topsaas.space](https://topsaas.space)
