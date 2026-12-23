@@ -23,3 +23,13 @@
 - Playback accessibility: verify captions, keyboard operation, reduced motion and mobile performance.
 
 Use synthetic or explicitly licensed assets. Document tool versions, input rights and actual measurements.
+
+
+## Programmatic launch-video production
+
+Source: @Nexa_Tech_Ai screenshot (December 23, 2026); seven of eighteen references visible and verified on GitHub. Two new repositories are included here; Remotion, Motion Canvas, GSAP, Anime.js, and Motion are already cataloged in this library.
+
+- [HyperFrames](https://github.com/heygen-com/hyperframes) — HeyGen's HTML-to-video authoring and rendering framework. Evaluate as an alternative to Remotion for templated launch videos, not a second required render engine.
+- [ManimGL](https://github.com/3b1b/manim) — Programmatic mathematical and explanatory animations; useful for finance, data and technical explainers.
+
+Suggested comparative lab: create the same 15-second launch-video template with Remotion and HyperFrames, then measure render time, reproducibility, visual quality, revision effort, dependencies and applicable license terms. Choose one renderer. For educational motion, compare Motion Canvas and Manim separately. GSAP, Anime.js and Motion are optional browser animation tools; do not adopt all three. See [web design and creative engineering](web-design.md) for the existing references. Nothing installed or runtime-validated.
