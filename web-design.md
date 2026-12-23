@@ -125,3 +125,12 @@ Curated starting points for original, accessible, high-performing web experience
 ## Additional notes
 
 Resources are categorized by primary use; do not install every listed tool. Verify current licenses, asset rights and dependencies before reuse.
+
+## Rapid website prototyping and discoverability
+
+- [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — Search discoverability fundamentals.
+- [Technical SEO for developers](https://developers.google.com/search/docs/fundamentals/get-started-developers) — Semantic content, indexing and structured data.
+- [Google Search learning paths](https://developers.google.com/search/blog/2026/10/seo-learning-paths) — Official tutorials for search and technical SEO.
+- [axe-core](https://github.com/dequelabs/axe-core) — Automated accessibility checks; add manual keyboard and touch review.
+
+Build reusable briefs and approved components for rapid generation: subject and audience, one concept, three intentional references, visual system, signature interaction, content and responsive constraints. Generate a prototype rapidly; verify it before publishing. Measure actual generation and review time, not assumed seconds.

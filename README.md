@@ -2,6 +2,12 @@
 
 A public research and engineering notebook for building better digital products at the intersection of creative technology, media, information integrity, and data.
 
+## Three learning pillars
+
+1. **Options research and value investing:** validate a disciplined workflow with small-scale simulated experiments, evidence, risk controls and human review. Premium selling is not risk-free or guaranteed passive income.
+2. **Conceptual web creation:** rapid prototypes with thoughtful art direction, interaction design, accessibility, SEO and real browser checks.
+3. **CTV/OTT media engineering:** learn native and TV web platforms using reproducible app and playback labs.
+
 ## Browse by discipline
 
 | Area | What you'll find |
@@ -9,9 +15,11 @@ A public research and engineering notebook for building better digital products 
 | [Web design & creative engineering](web-design.md) | Art direction, UI systems, iconography, motion, cinematic interactions, accessibility and performance |
 | [Design source posts](design-source-posts.md) | Original inspiration and provenance; verification status |
 | [Streaming video & media](media-streaming.md) | Playback, standards, production, advertising and programmatic media |
+| [Connected TV / OTT app development](connected-tv.md) | Roku, Apple TV, Fire TV, Android TV, Samsung Tizen and LG webOS learning path |
 | [News & verification](news-verification.md) | Evidence quality, source tracing, fact-checking and provenance |
 | [Financial data & analytics](financial-data.md) | Primary data sources, data tools, reproducible research |
 | [Options research](options-research.md) | Education, risk, data quality and paper-trading methodology |
+| [Multi-agent options research architecture](multi-agent-options-research.md) | Proposed 20-role system, deterministic checks, human review and research backlog |
 
 ## Technical portfolio roadmap
 
